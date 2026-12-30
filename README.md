@@ -18,3 +18,10 @@ A smart transportation concept that monitors vehicle speed on a highway using se
 
 ## Concepts Used
 Sensor interfacing, timing measurement, embedded systems, and intelligent transportation systems.
+
+## Calibration and Accuracy Notes
+
+- Measure the distance between the two sensor points accurately; speed = distance / time, so a small distance error directly changes the result.
+- Test with a moving object at a known, steady pace and compare the displayed speed before trusting over-speed alerts.
+- Shield IR sensors from strong sunlight and check ultrasonic readings for echoes from nearby objects.
+- Treat this prototype as a learning demonstration, not an enforcement-grade speed measurement.
